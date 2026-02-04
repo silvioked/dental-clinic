@@ -1,0 +1,115 @@
+/* Dental Clinic - clean, professional */
+:root {
+  --primary: #0d9488;
+  --primary-dark: #0f766e;
+  --bg: #f8fafc;
+  --card: #fff;
+  --text: #1e293b;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --error: #dc2626;
+  --success: #16a34a;
+  --warning: #d97706;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container { max-width: 960px; margin: 0 auto; padding: 0 1rem; }
+
+/* Header */
+.site-header { background: var(--card); border-bottom: 1px solid var(--border); padding: 0.75rem 0; }
+.site-header .container { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+.logo { font-weight: 700; font-size: 1.25rem; color: var(--primary); }
+.site-header nav { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.site-header nav a { font-size: 0.9rem; }
+.site-header nav a.active { font-weight: 600; color: var(--primary-dark); }
+.user-name { color: var(--text-muted); font-size: 0.9rem; margin-right: 0.5rem; }
+
+/* Main */
+.main-content { min-height: calc(100vh - 120px); padding: 1.5rem 0; }
+.page-container { }
+.main-content h1 { margin-top: 0; font-size: 1.5rem; }
+.main-content h2 { font-size: 1.15rem; margin: 0 0 0.75rem; }
+
+/* Cards */
+.card { background: var(--card); border-radius: 8px; padding: 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 1px 3px rgba(0,0,0,.06); border: 1px solid var(--border); }
+.card-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.card-list li.card { margin-bottom: 0; }
+
+/* Buttons */
+.btn { display: inline-block; padding: 0.5rem 1rem; border-radius: 6px; font-size: 0.9rem; cursor: pointer; border: none; background: var(--primary); color: #fff; }
+.btn:hover { background: var(--primary-dark); text-decoration: none; }
+.btn-secondary { background: var(--text-muted); }
+.btn-secondary:hover { background: #475569; }
+.btn-danger { background: var(--error); }
+.btn-danger:hover { background: #b91c1c; }
+.btn-small { padding: 0.35rem 0.75rem; font-size: 0.85rem; }
+.btn.active { background: var(--primary-dark); }
+
+/* Forms */
+label { display: block; margin-bottom: 0.5rem; font-weight: 500; font-size: 0.9rem; }
+input[type="text"], input[type="email"], input[type="password"], input[type="tel"], input[type="date"], input[type="time"], input[type="number"], select, textarea {
+  width: 100%; max-width: 320px; padding: 0.5rem 0.6rem; border: 1px solid var(--border); border-radius: 6px; font-size: 1rem;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--primary); }
+.form-inline label, .edit-form-inline label { display: inline-block; margin-right: 1rem; margin-bottom: 0.75rem; }
+.form-inline input[type="text"], .form-inline input[type="number"], .form-inline input[type="date"], .form-inline input[type="time"], .form-inline select, .form-inline textarea,
+.edit-form-inline input, .edit-form-inline select, .edit-form-inline textarea { max-width: 180px; }
+button[type="submit"] { margin-top: 0.5rem; margin-right: 0.5rem; }
+
+/* Messages */
+.message { padding: 0.6rem 0.8rem; border-radius: 6px; margin-bottom: 1rem; }
+.message.error { background: #fef2f2; color: var(--error); border: 1px solid #fecaca; }
+.message.success { background: #f0fdf4; color: var(--success); border: 1px solid #bbf7d0; }
+.message.info { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+
+/* Status badges */
+.status { display: inline-block; padding: 0.2rem 0.5rem; border-radius: 4px; font-size: 0.8rem; }
+.status-pending { background: #fef3c7; color: var(--warning); }
+.status-approved { background: #d1fae5; color: var(--success); }
+.status-cancelled { background: #fee2e2; color: var(--error); }
+.status-completed { background: #e0e7ff; color: #4338ca; }
+.role { font-size: 0.85rem; }
+.role-admin { color: var(--primary-dark); font-weight: 600; }
+
+/* Tables */
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th, .data-table td { padding: 0.6rem 0.75rem; text-align: left; border-bottom: 1px solid var(--border); }
+.data-table th { font-weight: 600; background: var(--bg); }
+.data-table tr:hover { background: var(--bg); }
+
+/* Lists */
+.action-list { list-style: none; padding: 0; margin: 0; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.appointment-list { list-style: none; padding: 0; margin: 0; }
+.appointment-list li { padding: 0.75rem 0; border-bottom: 1px solid var(--border); display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.appointment-list li:last-child { border-bottom: none; }
+.appointment-list .actions { margin-left: auto; }
+.link-danger { color: var(--error); }
+.slot-list { list-style: none; padding: 0; margin: 0.5rem 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.slot-list li label { display: inline; margin: 0; font-weight: normal; cursor: pointer; }
+
+/* Tabs */
+.tabs { margin-bottom: 1rem; }
+.tabs a { display: inline-block; padding: 0.4rem 0.8rem; border-radius: 6px; margin-right: 0.25rem; }
+.tabs a:hover { background: var(--border); }
+.tabs a.active { background: var(--primary); color: #fff; }
+
+/* Auth */
+.auth-content { display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 140px); }
+.auth-box { background: var(--card); padding: 2rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.08); border: 1px solid var(--border); width: 100%; max-width: 380px; }
+.auth-box h1 { margin-top: 0; }
+.auth-box form label { margin-top: 0.75rem; }
+.auth-box form label:first-of-type { margin-top: 0; }
+.auth-box button { width: 100%; padding: 0.6rem; margin-top: 1rem; }
+.auth-switch { margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted); }
+
+/* Stats */
+.stats.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+.stat-card { text-align: center; }
+.stat-number { font-size: 1.75rem; font-weight: 700; color: var(--primary); margin: 0.25rem 0; }
+
+/* Footer */
+.site-footer { background: var(--card); border-top: 1px solid var(--border); padding: 0.75rem 0; margin-top: auto; font-size: 0.85rem; color: var(--text-muted); }

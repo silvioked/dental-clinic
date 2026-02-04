@@ -1,0 +1,2 @@
+# Ensure shell scripts use LF so they run on Railway (Linux)
+railway/*.sh text eol=lf
